@@ -94,8 +94,6 @@ Obtén una clave gratuita en [Google AI Studio](https://aistudio.google.com/apik
 GEMINI_API_KEY=tu_clave_aqui
 ```
 
-> ⚠️ **Nota sobre cuota gratuita:** el límite gratuito de Gemini es por **proyecto de Google Cloud**, no por API key. Cada mensaje del cliente consume ~4–5 solicitudes (una por agente). Si se agota la cuota, crea un proyecto nuevo en [console.cloud.google.com](https://console.cloud.google.com) y genera una clave desde ahí.
-
 ### 4. Ejecutar la aplicación
 
 ```bash
@@ -108,13 +106,14 @@ Esto abrirá la interfaz en `http://localhost:8501` (o el puerto disponible).
 
 ## 🖼️ Captura de la interfaz
 
-![Captura de la interfaz](assets/image.png)
+![Vista del chat del concesionario](assets/image.png)
+
+![Conversación con descuento gradual por enojo](<assets/Captura de pantalla 2026-07-08 082910.png>)
+
 
 ---
 
 ## 🧪 Cómo probar el sistema
-
-El presupuesto **no es obligatorio**. Puedes iniciar la conversación directamente:
 
 ```
 Cliente: Hola, ¿qué sedanes tienen disponibles?
