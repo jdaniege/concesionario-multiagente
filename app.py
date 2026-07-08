@@ -24,7 +24,15 @@ if "mensajes_chat" not in st.session_state:
 # CABECERA
 # ---------------------------------------------------------
 st.title("🚗 Concesionario IA")
-st.caption("Sofía te atiende con el apoyo de Mateo, Valentina y Alex")
+
+if not st.session_state.mensajes_chat:
+    st.info(
+        "👋 ¡Bienvenido/a a nuestro concesionario!\n\n"
+        "Soy **Sofía**, su asesora virtual. Estoy aquí para ayudarle a encontrar "
+        "el vehículo ideal según sus necesidades y presupuesto.\n\n"
+        "Puede preguntarme por modelos disponibles, precios, colores y más. "
+        "¿En qué le puedo ayudar hoy?"
+    )
 
 # ---------------------------------------------------------
 # HISTORIAL DE MENSAJES
