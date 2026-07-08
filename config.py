@@ -8,4 +8,4 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 MODELO_GEMINI = "gemini-2.5-flash"
 
 # Regla de negocio: descuento máximo que Alex permitirá aprobar
-LIMITE_DESCUENTO_PCT = 10
+LIMITE_DESCUENTO_PCT = 15
